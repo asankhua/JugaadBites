@@ -29,6 +29,7 @@
     { id: "spinach", label: "Spinach", group: "kitchen" },
     { id: "peas", label: "Peas", group: "kitchen" },
     { id: "carrot", label: "Carrot", group: "kitchen" },
+    { id: "radish", label: "Radish", group: "kitchen" },
     { id: "beans", label: "Beans", group: "kitchen" },
     { id: "cabbage", label: "Cabbage", group: "kitchen" },
     { id: "cauliflower", label: "Cauliflower", group: "kitchen" },
@@ -639,7 +640,16 @@
     ["Capsicum prawns", 20, ["prawns", "capsicum", "onion"], "meat", "High heat. Capsicum and onion, then prawns for the last 4 minutes."],
     ["Spinach prawns", 20, ["prawns", "spinach", "garlic"], "meat", "Wilt and squeeze the spinach with garlic, then prawns for 4 minutes."],
     ["Ginger prawns", 15, ["prawns", "ginger", "garlic"], "meat", "Ginger and garlic fried until sweet, prawns in, done when they curl."],
-    ["Prawn fry", 15, ["prawns", "garlic", "lemon"], "meat", "Dry fry with garlic. Lemon after the pan comes off the heat."]
+    ["Prawn fry", 15, ["prawns", "garlic", "lemon"], "meat", "Dry fry with garlic. Lemon after the pan comes off the heat."],
+
+    ["Radish paratha", 35, ["atta", "radish"], "paratha", "Salt the chopped radish for 10 minutes, then squeeze out its water. Knead it into the atta, because wet radish makes sticky dough that tears when rolled."],
+    ["Radish aloo sabzi", 25, ["radish", "potato", "onion"], "dry", "Radish gives off water as it cooks. Cook it on medium heat with the lid off so that water evaporates instead of steaming the potato."],
+    ["Radish sambar", 40, ["lentils", "radish", "onion", "tomato"], "dal", "Cut the radish in thick half-moons and add it with the onion to the tadka, so it softens in the sambar but keeps its shape."],
+    ["Radish dal", 35, ["lentils", "radish", "garlic", "tomato"], "dal", "Grate the radish coarsely so it melts into the dal and thickens it. Large pieces stay sharp and watery in the mouth."],
+    ["Radish pulao", 30, ["rice", "radish", "peas", "onion"], "rice", "Dice the radish small and fry it until its water has gone. Wet radish makes the rice soggy and grey."],
+    ["Radish kachumber", 15, ["radish", "onion", "tomato", "lemon"], "salad", "Use firm, young radish. A woody or hollow one tastes sharp and dry, and no dressing will fix it."],
+    ["Radish poriyal", 20, ["radish", "coconut"], "dry", "Cut the radish into thin half-moons so it cooks through in the same time as the coconut. Thick pieces stay raw in the middle."],
+    ["Radish egg bhurji", 15, ["egg", "radish", "onion", "tomato"], "egg", "Grate the radish and squeeze out its water before it meets the pan. Wet radish stops the egg from setting into soft curds."]
   ];
 
   // Dishes people search for and cook at home. Same writers, keywords, and meal rules as the book above.
@@ -3596,6 +3606,7 @@
     ["pesarattu", "lentils"],
     ["batata", "potato"],
     ["gajar", "carrot"],
+    ["radish", "radish"],
     ["keema", "mutton"],
     ["doi", "curd"],
     ["chaas", "curd"],
@@ -3734,7 +3745,7 @@
     lentils: "lentils?", chickpeas: "chickpeas?", rajma: "rajma", sprouts: "sprouts?",
     peanuts: "peanuts?", milk: "milk", curd: "curd", butter: "butter", cheese: "cheese",
     onion: "onions?", tomato: "tomato(?:es)?", potato: "potato(?:es)?", spinach: "spinach",
-    peas: "peas?", carrot: "carrots?", beans: "beans?", cabbage: "cabbage",
+    peas: "peas?", carrot: "carrots?", radish: "radish(?:es)?", beans: "beans?", cabbage: "cabbage",
     cauliflower: "cauliflower", capsicum: "capsicum", eggplant: "eggplants?|brinjals?|aubergine",
     okra: "okra", mushroom: "mushrooms?", corn: "corn", lauki: "lauki",
     pumpkin: "pumpkins?", sweetpotato: "sweetpotato", methi: "methi",
